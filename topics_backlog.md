@@ -52,7 +52,7 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Needful Things: Guide to King's Castle Rock Finale — published 2026-10-05, slug: needful-things-guide
 - [x] Carrie: Stephen King's Debut Novel, Explained — published 2026-10-15, slug: carrie-debut-novel-explained
 - [x] 11/22/63: A Guide to King's Time-Travel Epic — published 2026-10-26, slug: 11-22-63-guide
-- [ ] Under the Dome: Plot Summary and Guide
+- [x] Under the Dome: Plot Summary and Guide — published 2026-11-09, slug: under-the-dome-plot-summary-guide
 - [ ] The Dead Zone: Plot Summary and Themes
 - [ ] Christine: Guide to King's Killer Car Novel
 - [ ] Cujo: Plot Summary and What It's Really About
