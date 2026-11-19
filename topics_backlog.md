@@ -22,7 +22,7 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] The Green Mile Reading Order (Original Serial Format vs. Collected Edition) — published 2026-09-17, slug: green-mile-reading-order
 - [x] Castle Rock Reading Order: Every Book Set in King's Fictional Maine Town — published 2026-10-01, slug: castle-rock-reading-order
 - [x] Holly Gibney Reading Order: Every Book and Story She Appears In — published 2026-11-05, slug: holly-gibney-reading-order
-- [ ] The Outsider Reading Order: How It Connects to the Mr. Mercedes/Holly Universe
+- [x] The Outsider Reading Order: How It Connects to the Mr. Mercedes/Holly Universe — published 2026-11-19, slug: the-outsider-reading-order
 - [ ] The Talisman and Black House Reading Order (King & Peter Straub Collaborations)
 - [ ] Stephen King Short Story Collections Reading Order (Night Shift to You Like It Darker)
 
