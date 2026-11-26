@@ -38,7 +38,7 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Stephen King's Best Books From the 1980s — published 2026-10-19, slug: stephen-king-best-books-1980s
 - [x] Stephen King's Best (and Most Controversial) Endings — published 2026-10-29, slug: stephen-king-best-controversial-endings
 - [x] The Best Stephen King Movie Adaptations, Ranked — published 2026-11-12, slug: best-stephen-king-movie-adaptations-ranked
-- [ ] Stephen King's Best Books From the 1990s
+- [x] Stephen King's Best Books From the 1990s — published 2026-11-26, slug: stephen-king-best-books-1990s
 - [ ] The Best Stephen King Short Stories, Ranked
 
 ## Per-book deep dives
