@@ -69,5 +69,5 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Gerald's Game: Netflix Adaptation vs. the Novel — published 2026-10-22, slug: geralds-game-netflix-adaptation-vs-novel
 - [x] 1922: Netflix Adaptation vs. the Novella — published 2026-11-02, slug: 1922-netflix-adaptation-vs-novella
 - [x] Christine: Movie vs. Book, Every Difference Explained — published 2026-11-16, slug: christine-movie-vs-book-differences-explained
-- [ ] Cujo: Movie vs. Book Ending Compared
+- [x] Cujo: Movie vs. Book Ending Compared — published 2026-11-30, slug: cujo-movie-vs-book-ending-compared
 - [ ] Under the Dome: TV Series vs. Book, What Changed
