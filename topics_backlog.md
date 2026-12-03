@@ -23,7 +23,7 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Castle Rock Reading Order: Every Book Set in King's Fictional Maine Town — published 2026-10-01, slug: castle-rock-reading-order
 - [x] Holly Gibney Reading Order: Every Book and Story She Appears In — published 2026-11-05, slug: holly-gibney-reading-order
 - [x] The Outsider Reading Order: How It Connects to the Mr. Mercedes/Holly Universe — published 2026-11-19, slug: the-outsider-reading-order
-- [ ] The Talisman and Black House Reading Order (King & Peter Straub Collaborations)
+- [x] The Talisman and Black House Reading Order (King & Peter Straub Collaborations) — published 2026-12-03, slug: talisman-black-house-reading-order
 - [ ] Stephen King Short Story Collections Reading Order (Night Shift to You Like It Darker)
 
 ## Best/worst rankings
