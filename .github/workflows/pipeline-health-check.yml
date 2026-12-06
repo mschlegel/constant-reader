@@ -39,8 +39,18 @@ jobs:
           fi
 
           now_epoch=$(date -u +%s)
-          today=$(date -u +%Y-%m-%d)
-          expected_epoch=$(date -u -d "$today 13:00:00" +%s)
+          # Most recent scheduled fire (Mon/Thu 13:00 UTC) at or before now,
+          # so a run GitHub delays past midnight UTC still checks the right day.
+          expected_epoch=""
+          for back in 0 1 2 3 4 5 6 7; do
+            day=$(date -u -d "@$((now_epoch - back*86400))" +%Y-%m-%d)
+            dow=$(date -u -d "$day" +%u) # 1=Mon ... 7=Sun
+            cand=$(date -u -d "$day 13:00:00" +%s)
+            if { [ "$dow" = 1 ] || [ "$dow" = 4 ]; } && [ "$cand" -le "$now_epoch" ]; then
+              expected_epoch=$cand
+              break
+            fi
+          done
           last_commit_human=$(date -u -d "@$last_commit_epoch" +"%Y-%m-%d %H:%M UTC")
           expected_human=$(date -u -d "@$expected_epoch" +"%Y-%m-%d %H:%M UTC")
 
