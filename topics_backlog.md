@@ -54,7 +54,7 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] 11/22/63: A Guide to King's Time-Travel Epic — published 2026-10-26, slug: 11-22-63-guide
 - [x] Under the Dome: Plot Summary and Guide — published 2026-11-09, slug: under-the-dome-plot-summary-guide
 - [x] The Dead Zone: Plot Summary and Themes — published 2026-11-23, slug: dead-zone-plot-summary-themes
-- [ ] Christine: Guide to King's Killer Car Novel
+- [x] Christine: Guide to King's Killer Car Novel — published 2026-12-07, slug: christine-guide
 - [ ] Cujo: Plot Summary and What It's Really About
 
 ## Book-vs-adaptation comparisons
