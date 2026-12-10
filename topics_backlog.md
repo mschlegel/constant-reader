@@ -25,6 +25,9 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] The Outsider Reading Order: How It Connects to the Mr. Mercedes/Holly Universe — published 2026-11-19, slug: the-outsider-reading-order
 - [x] The Talisman and Black House Reading Order (King & Peter Straub Collaborations) — published 2026-12-03, slug: talisman-black-house-reading-order
 - [ ] Stephen King Short Story Collections Reading Order (Night Shift to You Like It Darker)
+- [ ] Richard Bachman Books Reading Order (Including The Long Walk, Thinner, and Running Man)
+- [ ] Gwendy's Button Box Trilogy Reading Order (Castle Rock Tie-In With Richard Chizmar)
+- [ ] The Dark Tower Tie-In Novels: Where Insomnia, Black House, and Hearts in Atlantis Fit In
 
 ## Best/worst rankings
 - [x] The Best Stephen King Books, Ranked — published 2026-07-07, slug: best-stephen-king-books-ranked
@@ -39,7 +42,10 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Stephen King's Best (and Most Controversial) Endings — published 2026-10-29, slug: stephen-king-best-controversial-endings
 - [x] The Best Stephen King Movie Adaptations, Ranked — published 2026-11-12, slug: best-stephen-king-movie-adaptations-ranked
 - [x] Stephen King's Best Books From the 1990s — published 2026-11-26, slug: stephen-king-best-books-1990s
-- [ ] The Best Stephen King Short Stories, Ranked
+- [x] The Best Stephen King Short Stories, Ranked — published 2026-12-10, slug: best-stephen-king-short-stories-ranked
+- [ ] The Best Stephen King TV Series Adaptations, Ranked
+- [ ] Stephen King's Best Books From the 2000s
+- [ ] The Best Stephen King Opening Lines, Ranked
 
 ## Per-book deep dives
 - [x] IT: Full Plot Summary, Themes, and What the Ending Means — published 2026-07-07, slug: it-plot-summary-ending-explained
@@ -56,6 +62,8 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] The Dead Zone: Plot Summary and Themes — published 2026-11-23, slug: dead-zone-plot-summary-themes
 - [x] Christine: Guide to King's Killer Car Novel — published 2026-12-07, slug: christine-guide
 - [ ] Cujo: Plot Summary and What It's Really About
+- [ ] Firestarter: Guide to King's Psychic Thriller (and the Charlie McGee Story)
+- [ ] The Dark Half: Guide to King's Novel About Writing Under a Pseudonym
 
 ## Book-vs-adaptation comparisons
 - [x] The Shawshank Redemption: Movie vs. the Novella, Every Difference Explained — published 2026-07-09, slug: shawshank-redemption-movie-vs-novella
@@ -71,3 +79,5 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] Christine: Movie vs. Book, Every Difference Explained — published 2026-11-16, slug: christine-movie-vs-book-differences-explained
 - [x] Cujo: Movie vs. Book Ending Compared — published 2026-11-30, slug: cujo-movie-vs-book-ending-compared
 - [ ] Under the Dome: TV Series vs. Book, What Changed
+- [ ] The Long Walk (2025): Movie vs. the Richard Bachman Novel, What Changed
+- [ ] Salem's Lot: Comparing the 1979, 2004, and 2024 Adaptations to the Book
