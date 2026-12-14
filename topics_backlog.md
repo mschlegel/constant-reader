@@ -78,6 +78,6 @@ approval odds and the post-approval 180-day/3-sale requirement).
 - [x] 1922: Netflix Adaptation vs. the Novella — published 2026-11-02, slug: 1922-netflix-adaptation-vs-novella
 - [x] Christine: Movie vs. Book, Every Difference Explained — published 2026-11-16, slug: christine-movie-vs-book-differences-explained
 - [x] Cujo: Movie vs. Book Ending Compared — published 2026-11-30, slug: cujo-movie-vs-book-ending-compared
-- [ ] Under the Dome: TV Series vs. Book, What Changed
+- [x] Under the Dome: TV Series vs. Book, What Changed — published 2026-12-14, slug: under-the-dome-tv-series-vs-book
 - [ ] The Long Walk (2025): Movie vs. the Richard Bachman Novel, What Changed
 - [ ] Salem's Lot: Comparing the 1979, 2004, and 2024 Adaptations to the Book
