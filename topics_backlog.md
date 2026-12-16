@@ -62,7 +62,7 @@ affiliate clicks matter most.
 - [x] Under the Dome: Plot Summary and Guide — published 2026-11-09, slug: under-the-dome-plot-summary-guide
 - [x] The Dead Zone: Plot Summary and Themes — published 2026-11-23, slug: dead-zone-plot-summary-themes
 - [x] Christine: Guide to King's Killer Car Novel — published 2026-12-07, slug: christine-guide
-- [ ] Cujo: Plot Summary and What It's Really About
+- [x] Cujo: Plot Summary and What It's Really About — published 2026-12-16, slug: cujo-plot-summary-what-its-really-about
 - [ ] Firestarter: Guide to King's Psychic Thriller (and the Charlie McGee Story)
 - [ ] The Dark Half: Guide to King's Novel About Writing Under a Pseudonym
 
