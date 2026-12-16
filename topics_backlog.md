@@ -9,8 +9,9 @@ Within each bucket, unchecked topics are ordered highest-traffic-potential first
 (iconic/most-adapted titles, recent adaptations, high search-intent phrasing like
 "where to start" or "vs.") — pick top-down within the chosen bucket, don't shuffle.
 This ordering exists to front-load content likely to draw organic search traffic
-sooner, ahead of an Amazon Associates application (traffic + volume both help
-approval odds and the post-approval 180-day/3-sale requirement).
+sooner: the Amazon Associates account (tag constantrea0e-20) is new and must make
+3 qualifying sales within its first 180 days to stay open, so early traffic and
+affiliate clicks matter most.
 
 ## Reading order guides
 - [x] The Complete Stephen King Reading Order (Chronological, By Series, and Best Starting Points) — published 2026-07-07, slug: stephen-king-reading-order
