@@ -4,7 +4,7 @@ slug: carrie-three-film-adaptations-vs-book
 description: "How Brian De Palma's 1976 classic, the 2002 NBC TV movie, and the 2013 Chloë Grace Moretz remake each handle Stephen King's debut novel — and what all three change from the book."
 date: 2026-09-28
 ---
-*[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King&tag=YOURTAG-20)*, published in 1974, was Stephen King's first novel, and it's been adapted for the screen more times than almost anything else in his catalog: a 1976 theatrical film, a short-lived 1988 Broadway musical, a 2002 TV movie, a 2013 theatrical remake, and even an off-Broadway parody. The three film versions — 1976, 2002, and 2013 — each take a different approach to the same premise, and each changes the ending in a different way. Here's how all three compare to King's original novel.
+*[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King&tag=constantrea0e-20)*, published in 1974, was Stephen King's first novel, and it's been adapted for the screen more times than almost anything else in his catalog: a 1976 theatrical film, a short-lived 1988 Broadway musical, a 2002 TV movie, a 2013 theatrical remake, and even an off-Broadway parody. The three film versions — 1976, 2002, and 2013 — each take a different approach to the same premise, and each changes the ending in a different way. Here's how all three compare to King's original novel.
 
 ## The novel, briefly
 
@@ -14,7 +14,7 @@ What's easy to forget, because none of the films fully replicate it, is that the
 
 ## Carrie (1976): Brian De Palma's original
 
-Directed by Brian De Palma from a screenplay by Lawrence D. Cohen, the original *[Carrie](https://www.amazon.com/s?k=Carrie+1976+Blu-ray&tag=YOURTAG-20)* opened in theaters on November 3, 1976, with Sissy Spacek in the title role. The supporting cast is stacked with actors who went on to bigger things: Piper Laurie as Margaret White, John Travolta as Billy Nolan, Amy Irving as Sue Snell, William Katt as Tommy Ross, Nancy Allen as Chris Hargenson, P.J. Soles as Norma, and Betty Buckley as the sympathetic gym teacher, Miss Collins.
+Directed by Brian De Palma from a screenplay by Lawrence D. Cohen, the original *[Carrie](https://www.amazon.com/s?k=Carrie+1976+Blu-ray&tag=constantrea0e-20)* opened in theaters on November 3, 1976, with Sissy Spacek in the title role. The supporting cast is stacked with actors who went on to bigger things: Piper Laurie as Margaret White, John Travolta as Billy Nolan, Amy Irving as Sue Snell, William Katt as Tommy Ross, Nancy Allen as Chris Hargenson, P.J. Soles as Norma, and Betty Buckley as the sympathetic gym teacher, Miss Collins.
 
 De Palma's film drops the White Commission framing entirely and tells the story as a straightforward linear narrative, which makes it more of a conventional teen-horror movie than the novel's slow-motion catastrophe report. It also scales back the destruction dramatically: in the book, Carrie levels a meaningful chunk of Chamberlain and the death toll runs into the hundreds. The film, working with a modest budget, largely confines the carnage to the gymnasium — practical for a mid-1970s production, but a real tonal difference from the book's scope.
 
@@ -44,4 +44,4 @@ None of the three films fully captures the novel's documentary structure, and al
 
 The honest answer is that no adaptation has ever really attempted the book's central formal trick — burying the reader in reports and interviews after the fact so that the story's ending is never really in doubt, only its details. Reading the novel is still the only way to get that version of *Carrie*, and at under 200 pages, it's one of the fastest reads in King's whole catalog. If you want to see where it all started before comparing it to any of the films, the [complete Stephen King reading order guide](/stephen-king-reading-order/) is a good place to see how *Carrie* fits into everything he wrote after it, and our [ranking of King's scariest books](/scariest-stephen-king-books-ranked/) has more on where it lands relative to his other horror novels.
 
-Worth having on hand either way: the *[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King+novel&tag=YOURTAG-20)* paperback for the original, and the *[Carrie 1976/2013 double feature](https://www.amazon.com/s?k=Carrie+1976+2013+Blu-ray&tag=YOURTAG-20)* if you want to watch the two theatrical versions back to back.
+Worth having on hand either way: the *[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King+novel&tag=constantrea0e-20)* paperback for the original, and the *[Carrie 1976/2013 double feature](https://www.amazon.com/s?k=Carrie+1976+2013+Blu-ray&tag=constantrea0e-20)* if you want to watch the two theatrical versions back to back.

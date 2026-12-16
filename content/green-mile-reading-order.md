@@ -12,7 +12,7 @@ Here's how the serial actually worked, the order the six parts came out in, and 
 
 *The Green Mile* was released as six short paperback volumes between March and August 1996, roughly one per month:
 
-1. *[The Two Dead Girls](https://www.amazon.com/s?k=The+Green+Mile+Two+Dead+Girls+Stephen+King&tag=YOURTAG-20)* (March 1996)
+1. *[The Two Dead Girls](https://www.amazon.com/s?k=The+Green+Mile+Two+Dead+Girls+Stephen+King&tag=constantrea0e-20)* (March 1996)
 2. *The Mouse on the Mile* (April 1996)
 3. *Coffey's Hands* (May 1996)
 4. *The Bad Death of Eduard Delacroix* (June 1996)
@@ -23,7 +23,7 @@ Each volume ran under 100 pages and ended on a cliffhanger, in a format King has
 
 ## Or just read the collected edition
 
-If you'd rather not track down six separate mass-market paperbacks, *[The Green Mile: The Complete Serial Novel](https://www.amazon.com/s?k=The+Green+Mile+Complete+Serial+Novel+Stephen+King&tag=YOURTAG-20)* collects all six parts into one book, and it's by far the easier way to find and read the story today. The text is unchanged — the collected edition doesn't smooth anything over or revise the serial version — it's simply all six installments bound together with their original part titles intact as chapter divisions.
+If you'd rather not track down six separate mass-market paperbacks, *[The Green Mile: The Complete Serial Novel](https://www.amazon.com/s?k=The+Green+Mile+Complete+Serial+Novel+Stephen+King&tag=constantrea0e-20)* collects all six parts into one book, and it's by far the easier way to find and read the story today. The text is unchanged — the collected edition doesn't smooth anything over or revise the serial version — it's simply all six installments bound together with their original part titles intact as chapter divisions.
 
 For nearly every reader in 2026, this is the version you want. The novel wasn't written with hidden clues that only reveal themselves if you wait a month between sections; the serialized format was a marketing and publishing experiment, not a structural requirement of the story itself.
 
@@ -57,4 +57,4 @@ The film earned four Academy Award nominations, including Best Picture and a Bes
 
 ## Should you read it?
 
-Yes, and it's a good pick for readers who think of King as strictly a horror writer, since *The Green Mile* is closer to a supernatural courtroom-and-prison drama than anything resembling a monster story. Its horror, where it exists, is entirely human — Percy's cruelty, the mechanics of a 1930s execution, a justice system that gets things wrong — with John Coffey's ability functioning more as a source of grief than of scares. It sits comfortably alongside *[The Shawshank Redemption](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=YOURTAG-20)* as one of King's best cases for readers who don't typically reach for horror; see our guide to [King's best books for readers who don't like horror](/stephen-king-books-non-horror-readers/) for more in that vein. For where it ranks against the rest of his catalog, check our [list of King's best books](/best-stephen-king-books-ranked/), or start with our [full reading order guide](/stephen-king-reading-order/) if you're planning your next several King reads at once.
+Yes, and it's a good pick for readers who think of King as strictly a horror writer, since *The Green Mile* is closer to a supernatural courtroom-and-prison drama than anything resembling a monster story. Its horror, where it exists, is entirely human — Percy's cruelty, the mechanics of a 1930s execution, a justice system that gets things wrong — with John Coffey's ability functioning more as a source of grief than of scares. It sits comfortably alongside *[The Shawshank Redemption](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=constantrea0e-20)* as one of King's best cases for readers who don't typically reach for horror; see our guide to [King's best books for readers who don't like horror](/stephen-king-books-non-horror-readers/) for more in that vein. For where it ranks against the rest of his catalog, check our [list of King's best books](/best-stephen-king-books-ranked/), or start with our [full reading order guide](/stephen-king-reading-order/) if you're planning your next several King reads at once.

@@ -6,7 +6,7 @@ date: 2026-11-23
 ---
 *Spoilers follow for the full novel, including the ending.*
 
-Published in August 1979, *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=YOURTAG-20)* was Stephen King's seventh novel and the first time he wrote something that wasn't straightforwardly a horror story. There's a serial killer in it, but the book's real subject is political — what happens when one person can see a catastrophe coming and has to decide whether killing a man to stop it is the right thing to do.
+Published in August 1979, *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=constantrea0e-20)* was Stephen King's seventh novel and the first time he wrote something that wasn't straightforwardly a horror story. There's a serial killer in it, but the book's real subject is political — what happens when one person can see a catastrophe coming and has to decide whether killing a man to stop it is the right thing to do.
 
 ## The setup
 
@@ -52,4 +52,4 @@ USA Network also ran a much looser *Dead Zone* TV series from 2002 to 2007, with
 
 ## Should you read it?
 
-Yes — it's one of King's leanest, most tightly plotted early novels, and it's a good pick if you want to see him working outside straight horror without losing any of the tension. It also marks the start of his loose Castle Rock sequence; see our [Castle Rock reading order guide](/castle-rock-reading-order/) for how it connects to *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=YOURTAG-20)*, *The Dark Half*, and *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=YOURTAG-20)*. For where it lands against the rest of his catalog, check our [ranked list of King's best books](/best-stephen-king-books-ranked/), or see our [reading order guide](/stephen-king-reading-order/) for what to read next.
+Yes — it's one of King's leanest, most tightly plotted early novels, and it's a good pick if you want to see him working outside straight horror without losing any of the tension. It also marks the start of his loose Castle Rock sequence; see our [Castle Rock reading order guide](/castle-rock-reading-order/) for how it connects to *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=constantrea0e-20)*, *The Dark Half*, and *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=constantrea0e-20)*. For where it lands against the rest of his catalog, check our [ranked list of King's best books](/best-stephen-king-books-ranked/), or see our [reading order guide](/stephen-king-reading-order/) for what to read next.

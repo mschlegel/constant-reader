@@ -12,23 +12,23 @@ Unlike the Dark Tower books, these aren't a series in the sequential sense. You 
 
 These are the books that built Castle Rock into a place with its own history, and reading them in publication order is also reading them in the order King built on what came before.
 
-**1. *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=YOURTAG-20)* (1979)**
+**1. *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=constantrea0e-20)* (1979)**
 The first King book to use Castle Rock, though it's not really *about* the town — it's about Johnny Smith, who wakes from a five-year coma with the ability to see a person's future (or past) by touching them. Castle Rock's contribution to the plot is Frank Dodd, a sheriff's deputy revealed to be a serial killer terrorizing the town, which Johnny helps expose. It's a small piece of a bigger story, but it's the seed everything else grew from.
 
-**2. *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=YOURTAG-20)* (1981)**
+**2. *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=constantrea0e-20)* (1981)**
 The first novel actually set in Castle Rock from the ground up. A friendly St. Bernard contracts rabies and traps a mother and her young son in a dead car in the summer heat. It's one of King's leanest, most brutal books — almost no supernatural element, just a town, a sick animal, and bad luck compounding on bad luck.
 
-**3. *[The Dark Half](https://www.amazon.com/s?k=The+Dark+Half+Stephen+King&tag=YOURTAG-20)* (1989)**
+**3. *[The Dark Half](https://www.amazon.com/s?k=The+Dark+Half+Stephen+King&tag=constantrea0e-20)* (1989)**
 Technically set mostly in the neighboring town of Ludlow, where novelist Thad Beaumont lives, but it's a Castle Rock book because Alan Pangborn — who becomes the closest thing this corner of King's universe has to a recurring hero — is Castle Rock's sheriff, and he's the one investigating when Thad's pseudonym, George Stark, starts killing people in the real world. Pangborn carries over into the next two books, so this is where you want to meet him.
 
-**4. *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=YOURTAG-20)* (1991)**
+**4. *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=constantrea0e-20)* (1991)**
 Subtitled *The Last Castle Rock Story* on its original release, and it earns that subtitle — a mysterious new shop opens on Main Street, run by a stranger named Leland Gaunt who sells people exactly what they've always wanted, for a price that starts small and ends with the entire town tearing itself apart. King wrote it as a deliberate finale, literally destroying Castle Rock by the last page, in part because he said he needed to stop himself from being tempted back to it. (He came back anyway.) Pangborn returns here, now worn down by what happened in *The Dark Half*, which makes this land harder if you've read that book first.
 
 ## The novellas that fill in the gaps
 
 Two shorter works are essential to the full picture, and one of them is arguably the best writing to ever come out of Castle Rock.
 
-**Chronologically first: *[The Body](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=YOURTAG-20)* (1982, collected in *Different Seasons*)**
+**Chronologically first: *[The Body](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=constantrea0e-20)* (1982, collected in *Different Seasons*)**
 Set in the summer of 1960, decades before any of the four novels above, *The Body* follows four 12-year-old boys — Gordie Lachance, Chris Chambers, Teddy Duchamp, and Vern Tessio — on a walk along the railroad tracks outside Castle Rock to find the body of a missing kid. There's nothing supernatural in it at all; it's a story about childhood, class, and the kind of friendship you only get once. It was adapted into *Stand by Me* (1986), directed by Rob Reiner and starring Wil Wheaton, River Phoenix, Corey Feldman, and Jerry O'Connell — one of the most acclaimed King adaptations ever made, though the film relocated the town to Oregon for production reasons. Reading *The Body* doesn't require any of the other Castle Rock books, but it's worth knowing Ace Merrill, the hoodlum antagonist here, is the older brother of a kid who shows up again decades later in *Needful Things*.
 
 **Bridges directly into *Needful Things*: "The Sun Dog" (1990, collected in *Four Past Midnight*)**
@@ -41,7 +41,7 @@ A few shorter stories round out the town's history for completists, including "I
 Castle Rock stayed "destroyed" for over 25 years. Then King went back.
 
 **The Gwendy trilogy, with Richard Chizmar:**
-- *[Gwendy's Button Box](https://www.amazon.com/s?k=Gwendy%27s+Button+Box+Stephen+King&tag=YOURTAG-20)* (2017) — co-written with Chizmar, following a young girl in 1970s Castle Rock given a mysterious box with buttons that can do impossible — and terrible — things.
+- *[Gwendy's Button Box](https://www.amazon.com/s?k=Gwendy%27s+Button+Box+Stephen+King&tag=constantrea0e-20)* (2017) — co-written with Chizmar, following a young girl in 1970s Castle Rock given a mysterious box with buttons that can do impossible — and terrible — things.
 - *Gwendy's Magic Feather* (2019) — written solely by Chizmar, continuing Gwendy's story as an adult.
 - *Gwendy's Final Task* (2022) — King and Chizmar back together for the full-length conclusion, which also ties the trilogy into the Dark Tower mythology.
 

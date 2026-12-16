@@ -8,8 +8,8 @@ Stephen King has one other long-term writing partner besides himself, and it's n
 
 ## The reading order
 
-1. *[The Talisman](https://www.amazon.com/s?k=The+Talisman+Stephen+King+Peter+Straub&tag=YOURTAG-20)* (1984)
-2. *[Black House](https://www.amazon.com/s?k=Black+House+Stephen+King+Peter+Straub&tag=YOURTAG-20)* (2001)
+1. *[The Talisman](https://www.amazon.com/s?k=The+Talisman+Stephen+King+Peter+Straub&tag=constantrea0e-20)* (1984)
+2. *[Black House](https://www.amazon.com/s?k=Black+House+Stephen+King+Peter+Straub&tag=constantrea0e-20)* (2001)
 3. *Other Worlds Than These* (2026)
 
 There's no alternate order worth considering here — unlike a lot of King's catalog, this is a straight sequential story following one character, Jack Sawyer, across three different stages of his life. Read them in publication order.
@@ -18,7 +18,7 @@ There's no alternate order worth considering here — unlike a lot of King's cat
 
 Jack Sawyer is twelve years old, and his mother is dying of cancer in a faded New England resort town. A strange, childlike man named Speedy Parker tells Jack that he can save her — not through medicine, but by crossing into a parallel version of America called the Territories and retrieving an object called the Talisman, a crystal sphere that holds all worlds together. Jack learns he can "flip" between our world and the Territories, where most people and places have a double, or "twinner" — his own mother's twinner is the dying Queen of the Territories, which is why her illness and the Queen's are tied together.
 
-What follows is a cross-country journey, half of it through our world and half through its fantastical mirror, as Jack evades agents of a man named Morgan Sloat (his father's old business partner, and the twinner of Morgan of Orris, a Territories lord trying to seize the crown). It's a coming-of-age quest novel wearing horror-adjacent clothing — closer in tone to a dark fairy tale than to *[It](https://www.amazon.com/s?k=It+Stephen+King&tag=YOURTAG-20)* or *Pet Sematary*, and noticeably more Straub's sensibility (literary, interior, melancholy) blended with King's (propulsive, plainspoken, scary when it wants to be).
+What follows is a cross-country journey, half of it through our world and half through its fantastical mirror, as Jack evades agents of a man named Morgan Sloat (his father's old business partner, and the twinner of Morgan of Orris, a Territories lord trying to seize the crown). It's a coming-of-age quest novel wearing horror-adjacent clothing — closer in tone to a dark fairy tale than to *[It](https://www.amazon.com/s?k=It+Stephen+King&tag=constantrea0e-20)* or *Pet Sematary*, and noticeably more Straub's sensibility (literary, interior, melancholy) blended with King's (propulsive, plainspoken, scary when it wants to be).
 
 ## Black House (2001)
 

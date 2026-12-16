@@ -4,13 +4,13 @@ slug: the-outsider-reading-order
 description: "Is The Outsider a sequel to Mr. Mercedes? Here's exactly how Stephen King's 2018 novel connects to the Bill Hodges trilogy through Holly Gibney and Alec Pelley, and where it fits in reading order."
 date: 2026-11-19
 ---
-*[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=YOURTAG-20)* spends its first couple hundred pages looking like a standalone small-town procedural: a beloved Little League coach is arrested for a horrific child murder, the physical evidence against him is airtight, and he also has an ironclad alibi putting him in another city at the time. It reads like King doing police-procedural dread, full stop — and then, almost exactly halfway through, a familiar name shows up to help the investigators make sense of a case that isn't behaving like a normal case. That's the moment readers realize this isn't a new story. It's a continuation of one King had already spent three books building.
+*[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=constantrea0e-20)* spends its first couple hundred pages looking like a standalone small-town procedural: a beloved Little League coach is arrested for a horrific child murder, the physical evidence against him is airtight, and he also has an ironclad alibi putting him in another city at the time. It reads like King doing police-procedural dread, full stop — and then, almost exactly halfway through, a familiar name shows up to help the investigators make sense of a case that isn't behaving like a normal case. That's the moment readers realize this isn't a new story. It's a continuation of one King had already spent three books building.
 
 Here's how *The Outsider* actually fits with the Bill Hodges trilogy, who the shared characters are, and whether you need to read *Mr. Mercedes* first to follow it.
 
 ## Where it sits in the timeline
 
-*The Outsider* was published in May 2018, two years after *End of Watch* (2016) closed out the Bill Hodges trilogy. It's the fourth book to feature Holly Gibney, following *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=YOURTAG-20)* (2014), *Finders Keepers* (2015), and *End of Watch* (2016) — and it's followed by three more: the novella *If It Bleeds* (2020), the novel *Holly* (2023), and *Never Flinch* (2025). That makes *The Outsider* the hinge point in Holly's seven-book arc: the one that moves her from "supporting character in someone else's crime trilogy" to "lead investigator carrying her own series."
+*The Outsider* was published in May 2018, two years after *End of Watch* (2016) closed out the Bill Hodges trilogy. It's the fourth book to feature Holly Gibney, following *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=constantrea0e-20)* (2014), *Finders Keepers* (2015), and *End of Watch* (2016) — and it's followed by three more: the novella *If It Bleeds* (2020), the novel *Holly* (2023), and *Never Flinch* (2025). That makes *The Outsider* the hinge point in Holly's seven-book arc: the one that moves her from "supporting character in someone else's crime trilogy" to "lead investigator carrying her own series."
 
 King structures the book deliberately to work both ways. The first half is Ralph Anderson's story — a Flint City, Oklahoma detective arresting a man he's sure is guilty, then watching the case fall apart as evidence proves the suspect couldn't have been in two places at once. Holly doesn't show up until the investigation stalls out completely and the case starts bending toward something that isn't rationally possible. If you've read the Hodges books, her arrival reframes everything that came before. If you haven't, King still gives you enough to understand who she is and why Howie Gold's law office would call her in.
 
@@ -39,10 +39,10 @@ If you want the full experience, read them in this order:
 3. *End of Watch* (2016)
 4. *The Outsider* (2018)
 5. *If It Bleeds* (2020)
-6. *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=YOURTAG-20)* (2023)
+6. *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=constantrea0e-20)* (2023)
 7. *Never Flinch* (2025)
 
-If you'd rather skip straight to the supernatural material, start with *The Outsider* and go back to the Hodges trilogy later — it works as an entry point, just with less emotional payoff on Holly's introduction. See our [Bill Hodges trilogy reading order guide](/bill-hodges-trilogy-reading-order/) for a closer look at those first three books, and the novella *[If It Bleeds](https://www.amazon.com/s?k=If+It+Bleeds+Stephen+King&tag=YOURTAG-20)* for the direct follow-up to this one.
+If you'd rather skip straight to the supernatural material, start with *The Outsider* and go back to the Hodges trilogy later — it works as an entry point, just with less emotional payoff on Holly's introduction. See our [Bill Hodges trilogy reading order guide](/bill-hodges-trilogy-reading-order/) for a closer look at those first three books, and the novella *[If It Bleeds](https://www.amazon.com/s?k=If+It+Bleeds+Stephen+King&tag=constantrea0e-20)* for the direct follow-up to this one.
 
 ## The two TV adaptations don't connect to each other
 

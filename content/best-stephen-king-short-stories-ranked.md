@@ -14,7 +14,7 @@ A diner full of strangers gets besieged by sentient, murderous eighteen-wheelers
 
 ## 9. "Quitters, Inc." (*Night Shift*, 1978)
 
-A man trying to quit smoking signs up with a company that guarantees results — through methods that escalate from unsettling to openly terrifying the moment he slips up. It's King working in pure black comedy, and it's one of his most purely *fun* stories, premise and punchline both landing exactly where they should. It became the first and best segment of the 1985 anthology film *[Cat's Eye](https://www.amazon.com/s?k=Cat%27s+Eye+1985+Stephen+King&tag=YOURTAG-20)*, with James Woods playing the increasingly desperate smoker.
+A man trying to quit smoking signs up with a company that guarantees results — through methods that escalate from unsettling to openly terrifying the moment he slips up. It's King working in pure black comedy, and it's one of his most purely *fun* stories, premise and punchline both landing exactly where they should. It became the first and best segment of the 1985 anthology film *[Cat's Eye](https://www.amazon.com/s?k=Cat%27s+Eye+1985+Stephen+King&tag=constantrea0e-20)*, with James Woods playing the increasingly desperate smoker.
 
 ## 8. "The Raft" (*Skeleton Crew*, 1985, originally 1982)
 
@@ -50,7 +50,7 @@ An old man recalls, from the end of his life, the day as a boy when he met the l
 
 ## Where to find these
 
-Most of the stories above are spread across just a few collections: *[Night Shift](https://www.amazon.com/s?k=Night+Shift+Stephen+King&tag=YOURTAG-20)* (1978) has "Trucks," "Quitters, Inc.," "Children of the Corn," "The Boogeyman," and "The Woman in the Room." *[Skeleton Crew](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=YOURTAG-20)* (1985) has "The Raft," "Survivor Type," and "The Jaunt." "The Man in the Black Suit" is in *Everything's Eventual*, and "A Good Marriage" and "Big Driver" are both in *[Full Dark, No Stars](https://www.amazon.com/s?k=Full+Dark+No+Stars+Stephen+King&tag=YOURTAG-20)*. For the full picture of how his collections stack up against each other, see our [ranking of King's best short story collections](/best-stephen-king-short-story-collections-ranked/).
+Most of the stories above are spread across just a few collections: *[Night Shift](https://www.amazon.com/s?k=Night+Shift+Stephen+King&tag=constantrea0e-20)* (1978) has "Trucks," "Quitters, Inc.," "Children of the Corn," "The Boogeyman," and "The Woman in the Room." *[Skeleton Crew](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=constantrea0e-20)* (1985) has "The Raft," "Survivor Type," and "The Jaunt." "The Man in the Black Suit" is in *Everything's Eventual*, and "A Good Marriage" and "Big Driver" are both in *[Full Dark, No Stars](https://www.amazon.com/s?k=Full+Dark+No+Stars+Stephen+King&tag=constantrea0e-20)*. For the full picture of how his collections stack up against each other, see our [ranking of King's best short story collections](/best-stephen-king-short-story-collections-ranked/).
 
 ## Honorable mentions
 

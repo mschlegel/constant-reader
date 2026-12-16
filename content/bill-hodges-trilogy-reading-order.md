@@ -10,9 +10,9 @@ Here's the order, what happens in each book, and how the trilogy connects to the
 
 ## The reading order
 
-1. *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=YOURTAG-20)* (2014)
-2. *[Finders Keepers](https://www.amazon.com/s?k=Finders+Keepers+Stephen+King&tag=YOURTAG-20)* (2015)
-3. *[End of Watch](https://www.amazon.com/s?k=End+of+Watch+Stephen+King&tag=YOURTAG-20)* (2016)
+1. *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=constantrea0e-20)* (2014)
+2. *[Finders Keepers](https://www.amazon.com/s?k=Finders+Keepers+Stephen+King&tag=constantrea0e-20)* (2015)
+3. *[End of Watch](https://www.amazon.com/s?k=End+of+Watch+Stephen+King&tag=constantrea0e-20)* (2016)
 
 Read them in publication order. Unlike a lot of King's loosely-connected Castle Rock books, this is a direct serialized story — each book picks up characters, relationships, and unresolved threads from the one before it. Skipping around will spoil major plot turns.
 
@@ -38,9 +38,9 @@ It's the darkest book of the three, and the one where King leans fully into the 
 
 Holly Gibney is the character King clearly wasn't done with, and after *End of Watch* she carries her own connected run of books, now with supernatural elements front and center rather than kept at arm's length:
 
-- *[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=YOURTAG-20)* (2018) — Holly is brought in on a horrifying child-murder case that turns out to involve a shapeshifting entity, not a human suspect.
+- *[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=constantrea0e-20)* (2018) — Holly is brought in on a horrifying child-murder case that turns out to involve a shapeshifting entity, not a human suspect.
 - *If It Bleeds* (2020, in the novella collection of the same name) — a direct sequel to *The Outsider* built entirely around Holly.
-- *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=YOURTAG-20)* (2023) — Holly's first outing as a true solo lead, investigating a pair of elderly, cannibalistic academics.
+- *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=constantrea0e-20)* (2023) — Holly's first outing as a true solo lead, investigating a pair of elderly, cannibalistic academics.
 - *Never Flinch* (2025) — Holly's most recent case, continuing the series.
 
 You don't strictly need to read the Bill Hodges trilogy before starting the Holly books — *The Outsider* works fine as a standalone entry point — but several character details and Holly's whole emotional arc (from anxious sidekick to confident investigator) land with a lot more weight if you've read where she started. For the bigger picture of how these books tie into King's other Maine-set fiction, see our guide to [how King's books connect](/stephen-king-universe-connections/).

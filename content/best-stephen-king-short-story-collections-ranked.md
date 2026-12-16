@@ -10,7 +10,7 @@ Here's every collection, ranked from must-own to skippable, with the standout en
 
 ## 1. Skeleton Crew (1985)
 
-The best pure horror collection King has published, and the one most fans point to first. It contains *[The Mist](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=YOURTAG-20)* — the novella that became the 2007 Frank Darabont film with the famously bleaker-than-the-book ending — along with "The Raft," a lean, nasty piece about four teenagers trapped on a lake raft by something in the water, and "Survivor Type," a stomach-turning shipwreck story that's as extreme as King gets. What makes *Skeleton Crew* the best of the collections isn't just the highs, it's the consistency: there's almost no filler across its 20-plus stories.
+The best pure horror collection King has published, and the one most fans point to first. It contains *[The Mist](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=constantrea0e-20)* — the novella that became the 2007 Frank Darabont film with the famously bleaker-than-the-book ending — along with "The Raft," a lean, nasty piece about four teenagers trapped on a lake raft by something in the water, and "Survivor Type," a stomach-turning shipwreck story that's as extreme as King gets. What makes *Skeleton Crew* the best of the collections isn't just the highs, it's the consistency: there's almost no filler across its 20-plus stories.
 
 ## 2. Different Seasons (1982)
 
@@ -18,7 +18,7 @@ Only four novellas, but the highest hit rate of any King collection and the sour
 
 ## 3. Night Shift (1978)
 
-King's first collection, published before he'd fully settled into the writer he'd become, and it shows — in a good way. It's rawer and pulpier than his later work, with "Children of the Corn" (spawning an entire, mostly unrelated film franchise), "Graveyard Shift," and "Jerusalem's Lot," a Lovecraftian prequel-in-spirit to *[Salem's Lot](https://www.amazon.com/s?k=Salem%27s+Lot+Stephen+King&tag=YOURTAG-20)*. Not every story has aged equally well, but it's essential as a document of where King started and it's got a higher percentage of genuinely scary entries than most of his later collections.
+King's first collection, published before he'd fully settled into the writer he'd become, and it shows — in a good way. It's rawer and pulpier than his later work, with "Children of the Corn" (spawning an entire, mostly unrelated film franchise), "Graveyard Shift," and "Jerusalem's Lot," a Lovecraftian prequel-in-spirit to *[Salem's Lot](https://www.amazon.com/s?k=Salem%27s+Lot+Stephen+King&tag=constantrea0e-20)*. Not every story has aged equally well, but it's essential as a document of where King started and it's got a higher percentage of genuinely scary entries than most of his later collections.
 
 ## 4. Everything's Eventual (2002)
 
@@ -38,7 +38,7 @@ Four novellas of wildly varying quality. "The Langoliers" (adapted into a 1995 A
 
 ## 8. You Like It Darker (2024)
 
-King's most recent collection is also one of his more consistent recent efforts, mixing horror with the melancholy, mortality-focused tone of his later work. "Rattlesnakes" is a direct sequel to *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=YOURTAG-20)*, decades later, and "Danny Coughlin's Bad Dream" is a slow-burn about a man whose dreams keep predicting crimes. It's early to know how this one will be remembered long-term, but it's a stronger showing than either of the two collections just before it.
+King's most recent collection is also one of his more consistent recent efforts, mixing horror with the melancholy, mortality-focused tone of his later work. "Rattlesnakes" is a direct sequel to *[Cujo](https://www.amazon.com/s?k=Cujo+Stephen+King&tag=constantrea0e-20)*, decades later, and "Danny Coughlin's Bad Dream" is a slow-burn about a man whose dreams keep predicting crimes. It's early to know how this one will be remembered long-term, but it's a stronger showing than either of the two collections just before it.
 
 ## 9. Full Dark, No Stars (2010)
 
@@ -58,4 +58,4 @@ Most fan rankings put this at the bottom, and it's hard to argue. There are a ha
 
 ## Where to start
 
-If you want the single best entry point, *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=YOURTAG-20)* is the easiest sell — four novellas, three of them genuinely great, two of them adapted into films most people already love. If you specifically want horror rather than King's non-horror side, *[Skeleton Crew](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=YOURTAG-20)* is the better pick. From there, work backward through this list — the drop-off in quality from top to bottom is real, but even the weaker collections have a story or two worth reading. For where King's short fiction fits against his full catalog, see our [ranked list of his best books overall](/best-stephen-king-books-ranked/).
+If you want the single best entry point, *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=constantrea0e-20)* is the easiest sell — four novellas, three of them genuinely great, two of them adapted into films most people already love. If you specifically want horror rather than King's non-horror side, *[Skeleton Crew](https://www.amazon.com/s?k=Skeleton+Crew+Stephen+King&tag=constantrea0e-20)* is the better pick. From there, work backward through this list — the drop-off in quality from top to bottom is real, but even the weaker collections have a story or two worth reading. For where King's short fiction fits against his full catalog, see our [ranked list of his best books overall](/best-stephen-king-books-ranked/).

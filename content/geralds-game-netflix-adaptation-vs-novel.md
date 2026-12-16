@@ -6,7 +6,7 @@ date: 2026-10-22
 ---
 *Spoilers follow for both the 1992 novel and the 2017 Netflix film, including the endings.*
 
-Stephen King's *[Gerald's Game](https://www.amazon.com/s?k=Gerald%27s+Game+Stephen+King&tag=YOURTAG-20)* spent a quarter century on the "unfilmable Stephen King novel" list, and for good reason — nearly the entire book takes place inside one woman's head while her body is handcuffed to a bed in an empty lake house. When Mike Flanagan finally adapted it for Netflix in 2017, he had to solve a structural problem the novel never has to: how do you dramatize 300-plus pages of internal monologue without just filming someone lying still and thinking? His answer changes how the story unfolds almost scene to scene, even though the plot beats land in mostly the same places.
+Stephen King's *[Gerald's Game](https://www.amazon.com/s?k=Gerald%27s+Game+Stephen+King&tag=constantrea0e-20)* spent a quarter century on the "unfilmable Stephen King novel" list, and for good reason — nearly the entire book takes place inside one woman's head while her body is handcuffed to a bed in an empty lake house. When Mike Flanagan finally adapted it for Netflix in 2017, he had to solve a structural problem the novel never has to: how do you dramatize 300-plus pages of internal monologue without just filming someone lying still and thinking? His answer changes how the story unfolds almost scene to scene, even though the plot beats land in mostly the same places.
 
 ## The setup is identical in both versions
 
@@ -26,7 +26,7 @@ Late in her ordeal, Jessie becomes convinced a figure is visiting her bedroom at
 
 ## A direct tie to Dolores Claiborne
 
-King wrote *Gerald's Game* as a loose companion piece to *[Dolores Claiborne](https://www.amazon.com/s?k=Dolores+Claiborne+Stephen+King&tag=YOURTAG-20)*, published the same year. Both novels center on women in crisis tied to the same 1963 solar eclipse in Maine — Jessie's abuse happens that day, and so does the climax of Dolores's own story, in which she kills her abusive husband. The books briefly cross over: in one of Jessie's visions, she perceives Dolores on the far side of the lake going through her own ordeal. It's a blink-and-you'll-miss-it connection in the prose, and the Netflix film keeps a nod to it but necessarily loses the texture, since *Dolores Claiborne* has its own separate 1995 film (starring Kathy Bates) that doesn't reference *Gerald's Game* at all.
+King wrote *Gerald's Game* as a loose companion piece to *[Dolores Claiborne](https://www.amazon.com/s?k=Dolores+Claiborne+Stephen+King&tag=constantrea0e-20)*, published the same year. Both novels center on women in crisis tied to the same 1963 solar eclipse in Maine — Jessie's abuse happens that day, and so does the climax of Dolores's own story, in which she kills her abusive husband. The books briefly cross over: in one of Jessie's visions, she perceives Dolores on the far side of the lake going through her own ordeal. It's a blink-and-you'll-miss-it connection in the prose, and the Netflix film keeps a nod to it but necessarily loses the texture, since *Dolores Claiborne* has its own separate 1995 film (starring Kathy Bates) that doesn't reference *Gerald's Game* at all.
 
 ## How Jessie actually escapes
 

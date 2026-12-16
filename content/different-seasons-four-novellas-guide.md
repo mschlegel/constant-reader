@@ -4,7 +4,7 @@ slug: different-seasons-four-novellas-guide
 description: "A guide to Stephen King's Different Seasons — the four novellas inside it, what each one is about, and how three became some of the best-loved King adaptations ever made."
 date: 2026-09-24
 ---
-Published by Viking on August 27, 1982, *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=YOURTAG-20)* is one of the strangest entries in Stephen King's bibliography for a simple reason: it's barely a horror book. It's a collection of four novellas, each one tied to a season and a mood, and only one of the four has anything supernatural in it at all. King wrote it partly to prove to himself and everyone else that he could do more than horror — and the results include some of the most acclaimed film adaptations his work has ever produced.
+Published by Viking on August 27, 1982, *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=constantrea0e-20)* is one of the strangest entries in Stephen King's bibliography for a simple reason: it's barely a horror book. It's a collection of four novellas, each one tied to a season and a mood, and only one of the four has anything supernatural in it at all. King wrote it partly to prove to himself and everyone else that he could do more than horror — and the results include some of the most acclaimed film adaptations his work has ever produced.
 
 If you only know this book through its movies, it's worth understanding what's actually in it, because the collection as a whole is a genuinely different reading experience than any of the individual films suggest on their own.
 
@@ -12,9 +12,9 @@ If you only know this book through its movies, it's worth understanding what's a
 
 Each novella carries its own subtitle tying it to a season, which is where the book's title comes from:
 
-- **"Hope Springs Eternal": Rita Hayworth and Shawshank Redemption** — adapted as *[The Shawshank Redemption](https://www.amazon.com/s?k=The+Shawshank+Redemption+movie&tag=YOURTAG-20)* (1994)
-- **"Summer of Corruption": Apt Pupil** — adapted as *[Apt Pupil](https://www.amazon.com/s?k=Apt+Pupil+1998+movie&tag=YOURTAG-20)* (1998)
-- **"Fall from Innocence": The Body** — adapted as *[Stand by Me](https://www.amazon.com/s?k=Stand+by+Me+1986+movie&tag=YOURTAG-20)* (1986)
+- **"Hope Springs Eternal": Rita Hayworth and Shawshank Redemption** — adapted as *[The Shawshank Redemption](https://www.amazon.com/s?k=The+Shawshank+Redemption+movie&tag=constantrea0e-20)* (1994)
+- **"Summer of Corruption": Apt Pupil** — adapted as *[Apt Pupil](https://www.amazon.com/s?k=Apt+Pupil+1998+movie&tag=constantrea0e-20)* (1998)
+- **"Fall from Innocence": The Body** — adapted as *[Stand by Me](https://www.amazon.com/s?k=Stand+by+Me+1986+movie&tag=constantrea0e-20)* (1986)
 - **"A Winter's Tale": The Breathing Method** — never adapted
 
 Three out of four became films, which is an unusually high hit rate for any single book, let alone one that isn't horror. The fourth, "The Breathing Method," remains the collection's most overlooked piece simply because there's no movie pulling readers toward it.

@@ -5,12 +5,12 @@ description: "Do you need to read The Shining before Doctor Sleep? The reading o
 seo_title: "The Shining Timeline & Doctor Sleep Reading Order"
 date: 2026-08-03
 ---
-*[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=YOURTAG-20)* is a direct sequel to *[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=YOURTAG-20)*, so the reading order itself isn't really in question — read The Shining first. What's genuinely confusing is the timeline: 36 years pass between the two books, King wrote them 36 years apart in real life too, and two very different movie adaptations layer their own, sometimes contradictory, version of events on top. Here's how the books actually line up, and what to know if you're coming from the films instead.
+*[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=constantrea0e-20)* is a direct sequel to *[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=constantrea0e-20)*, so the reading order itself isn't really in question — read The Shining first. What's genuinely confusing is the timeline: 36 years pass between the two books, King wrote them 36 years apart in real life too, and two very different movie adaptations layer their own, sometimes contradictory, version of events on top. Here's how the books actually line up, and what to know if you're coming from the films instead.
 
 ## The reading order
 
-1. **[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=YOURTAG-20)** (1977)
-2. **[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=YOURTAG-20)** (2013)
+1. **[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=constantrea0e-20)** (1977)
+2. **[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=constantrea0e-20)** (2013)
 
 That's the whole list. Unlike the Dark Tower's web of tie-ins, this is a clean, two-book sequel relationship — no side novellas, no connected short stories you need to track down first. Doctor Sleep assumes you know what happened at the Overlook, and it spoils The Shining's ending in its first act, so there's no reasonable way to read them out of order.
 

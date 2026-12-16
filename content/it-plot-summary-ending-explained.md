@@ -6,7 +6,7 @@ date: 2026-07-07
 ---
 *Spoilers follow for the full novel, including the ending.*
 
-Published in 1986, *[It](https://www.amazon.com/s?k=It+Stephen+King&tag=YOURTAG-20)* is Stephen King's longest and most structurally ambitious novel — over 1,100 pages telling one story across two timelines simultaneously. It's also one of his most personal: a book about how childhood trauma doesn't go away, it just waits.
+Published in 1986, *[It](https://www.amazon.com/s?k=It+Stephen+King&tag=constantrea0e-20)* is Stephen King's longest and most structurally ambitious novel — over 1,100 pages telling one story across two timelines simultaneously. It's also one of his most personal: a book about how childhood trauma doesn't go away, it just waits.
 
 ## The setup
 

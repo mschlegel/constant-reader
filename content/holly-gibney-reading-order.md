@@ -10,13 +10,13 @@ That makes her reading order a little more tangled than most King series, becaus
 
 ## The full Holly Gibney reading order
 
-1. *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=YOURTAG-20)* (2014)
+1. *[Mr. Mercedes](https://www.amazon.com/s?k=Mr+Mercedes+Stephen+King&tag=constantrea0e-20)* (2014)
 2. *Finders Keepers* (2015)
 3. *End of Watch* (2016)
-4. *[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=YOURTAG-20)* (2018)
+4. *[The Outsider](https://www.amazon.com/s?k=The+Outsider+Stephen+King&tag=constantrea0e-20)* (2018)
 5. *If It Bleeds* (2020), the title novella in the collection of the same name
-6. *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=YOURTAG-20)* (2023)
-7. *[Never Flinch](https://www.amazon.com/s?k=Never+Flinch+Stephen+King&tag=YOURTAG-20)* (2025)
+6. *[Holly](https://www.amazon.com/s?k=Holly+Stephen+King&tag=constantrea0e-20)* (2023)
+7. *[Never Flinch](https://www.amazon.com/s?k=Never+Flinch+Stephen+King&tag=constantrea0e-20)* (2025)
 
 Publication order is the right order here, full stop. Unlike some of King's looser Castle Rock connections, Holly's books track her personal growth in a specific sequence — from the trembling, tic-ridden woman who can barely make eye contact in *Mr. Mercedes* to the confident, licensed private investigator running her own agency in *Never Flinch*. Reading out of order doesn't just risk spoilers, it scrambles the actual point of the series, which is watching her change.
 

@@ -6,7 +6,7 @@ date: 2026-10-05
 ---
 *Spoilers follow for the full novel, including the ending.*
 
-Published in October 1991, *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=YOURTAG-20)* carries a subtitle on its original cover that tells you exactly what King was doing with it: *The Last Castle Rock Story*. After *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=YOURTAG-20)*, *Cujo*, and *The Dark Half* had all passed through his fictional Maine town, King decided to close it out on purpose — not with a quiet exit, but by having the whole place tear itself apart. It's one of his darkest small-town novels, and also one of his funniest, in the specific way King gets funny right before something terrible happens.
+Published in October 1991, *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=constantrea0e-20)* carries a subtitle on its original cover that tells you exactly what King was doing with it: *The Last Castle Rock Story*. After *[The Dead Zone](https://www.amazon.com/s?k=The+Dead+Zone+Stephen+King&tag=constantrea0e-20)*, *Cujo*, and *The Dark Half* had all passed through his fictional Maine town, King decided to close it out on purpose — not with a quiet exit, but by having the whole place tear itself apart. It's one of his darkest small-town novels, and also one of his funniest, in the specific way King gets funny right before something terrible happens.
 
 ## The setup
 
@@ -34,7 +34,7 @@ It's also King working through his feelings about consumerism and desire pretty 
 
 ## The 1993 film adaptation
 
-*[Needful Things](https://www.amazon.com/s?k=Needful+Things+1993+movie&tag=YOURTAG-20)* was adapted the same year, directed by Fraser C. Heston and starring Max von Sydow as Leland Gaunt, Ed Harris as Alan Pangborn, Bonnie Bedelia as Polly Chalmers, J.T. Walsh as Buster Keeton, and Amanda Plummer as Nettie Cobb. Von Sydow's performance is generally the film's best-reviewed element — his Gaunt is dry, patient, and genuinely menacing in a way that doesn't need special effects to land.
+*[Needful Things](https://www.amazon.com/s?k=Needful+Things+1993+movie&tag=constantrea0e-20)* was adapted the same year, directed by Fraser C. Heston and starring Max von Sydow as Leland Gaunt, Ed Harris as Alan Pangborn, Bonnie Bedelia as Polly Chalmers, J.T. Walsh as Buster Keeton, and Amanda Plummer as Nettie Cobb. Von Sydow's performance is generally the film's best-reviewed element — his Gaunt is dry, patient, and genuinely menacing in a way that doesn't need special effects to land.
 
 The film compresses the novel's slow-burn structure considerably, which is where most of its problems come from: the book spends real time letting each deed and each resentment build on its own before colliding, and the movie doesn't have the runtime to earn that same accumulation. The ending changes matters too. In the book, Alan meaningfully defeats Gaunt by taking back the bag of souls, forcing him out in a way that feels like an actual (if costly) victory. In the film, the climax is reduced to an explosion at the shop triggered by Keeton's suicide vest, after which Gaunt simply walks out of the wreckage unharmed, taunts Alan and Polly, and leaves on his own terms — a much more defeatist note than the book strikes, and one that critics at the time singled out as a letdown.
 

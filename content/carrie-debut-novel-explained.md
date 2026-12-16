@@ -6,13 +6,13 @@ date: 2026-10-15
 ---
 *Spoilers follow for the full novel, including the ending.*
 
-Published on April 5, 1974, by Doubleday, *[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King&tag=YOURTAG-20)* is Stephen King's first novel — and one of the unlikeliest debuts in modern horror, given that King almost threw it away before it was finished. It's short by his later standards, barely over 200 pages, but it already has the two things that would define his career: an ordinary setting turned lethal, and a genuine, uncomfortable empathy for the person causing the carnage.
+Published on April 5, 1974, by Doubleday, *[Carrie](https://www.amazon.com/s?k=Carrie+Stephen+King&tag=constantrea0e-20)* is Stephen King's first novel — and one of the unlikeliest debuts in modern horror, given that King almost threw it away before it was finished. It's short by his later standards, barely over 200 pages, but it already has the two things that would define his career: an ordinary setting turned lethal, and a genuine, uncomfortable empathy for the person causing the carnage.
 
 ## How the book came to exist
 
 King started *Carrie* as a short story intended for *Cavalier*, a men's magazine that had bought some of his earlier work. He based the title character partly on two girls he'd known in high school — both isolated, both from strict households, both treated badly by classmates in ways that stuck with him. A few pages in, he decided he didn't understand teenage girls or the mechanics of a girls' locker room well enough to keep going, and threw the draft in the trash.
 
-His wife, Tabitha King, fished it out, read it, and told him it was worth finishing — she thought the premise was strong and offered to help him get the details right. That rescued draft became the novel. King has told the story many times, including in his memoir *[On Writing](https://www.amazon.com/s?k=On+Writing+Stephen+King&tag=YOURTAG-20)*, and it's become one of the more famous "nearly didn't happen" anecdotes in publishing — not just because the book got finished, but because the money from it changed his life. He was teaching high school English and barely scraping by when Doubleday bought the novel for a modest advance; the paperback rights then sold for $400,000, more money than he'd ever seen, and it let him quit teaching and write full-time.
+His wife, Tabitha King, fished it out, read it, and told him it was worth finishing — she thought the premise was strong and offered to help him get the details right. That rescued draft became the novel. King has told the story many times, including in his memoir *[On Writing](https://www.amazon.com/s?k=On+Writing+Stephen+King&tag=constantrea0e-20)*, and it's become one of the more famous "nearly didn't happen" anecdotes in publishing — not just because the book got finished, but because the money from it changed his life. He was teaching high school English and barely scraping by when Doubleday bought the novel for a modest advance; the paperback rights then sold for $400,000, more money than he'd ever seen, and it let him quit teaching and write full-time.
 
 ## The setup
 

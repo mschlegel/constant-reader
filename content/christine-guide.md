@@ -6,7 +6,7 @@ date: 2026-12-07
 ---
 *Spoilers follow for the full novel, including the ending.*
 
-Published on April 29, 1983 by Viking, *[Christine](https://www.amazon.com/s?k=Christine+Stephen+King&tag=YOURTAG-20)* is Stephen King's "haunted car" novel — and one of three books he put out that single year, alongside *[Pet Sematary](https://www.amazon.com/s?k=Pet+Sematary+Stephen+King&tag=YOURTAG-20)* and the illustrated novella *[Cycle of the Werewolf](https://www.amazon.com/s?k=Cycle+of+the+Werewolf+Stephen+King&tag=YOURTAG-20)*. It's a different kind of horror than either of those: not a monster from outside, but a 1958 Plymouth Fury that is, somehow, alive, jealous, and willing to kill for the boy who owns it.
+Published on April 29, 1983 by Viking, *[Christine](https://www.amazon.com/s?k=Christine+Stephen+King&tag=constantrea0e-20)* is Stephen King's "haunted car" novel — and one of three books he put out that single year, alongside *[Pet Sematary](https://www.amazon.com/s?k=Pet+Sematary+Stephen+King&tag=constantrea0e-20)* and the illustrated novella *[Cycle of the Werewolf](https://www.amazon.com/s?k=Cycle+of+the+Werewolf+Stephen+King&tag=constantrea0e-20)*. It's a different kind of horror than either of those: not a monster from outside, but a 1958 Plymouth Fury that is, somehow, alive, jealous, and willing to kill for the boy who owns it.
 
 ## The setup
 

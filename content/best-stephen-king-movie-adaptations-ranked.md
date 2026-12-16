@@ -10,7 +10,7 @@ This list ranks the films by a mix of critical reception, cultural staying power
 
 ## 1. The Shawshank Redemption (1994)
 
-Adapted from the novella *Rita Hayworth and Shawshank Redemption* (collected in *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=YOURTAG-20)*), Frank Darabont's film was a box-office disappointment on release and is now routinely cited as one of the best movies ever made, King adaptation or otherwise. It's also the clearest example of King's non-horror writing working on screen — a prison drama about hope and patience that barely resembles the "master of horror" reputation that still follows him. Tim Robbins and Morgan Freeman's performances, and Darabont's unhurried pacing, turned a mid-length novella into something that earned seven Oscar nominations.
+Adapted from the novella *Rita Hayworth and Shawshank Redemption* (collected in *[Different Seasons](https://www.amazon.com/s?k=Different+Seasons+Stephen+King&tag=constantrea0e-20)*), Frank Darabont's film was a box-office disappointment on release and is now routinely cited as one of the best movies ever made, King adaptation or otherwise. It's also the clearest example of King's non-horror writing working on screen — a prison drama about hope and patience that barely resembles the "master of horror" reputation that still follows him. Tim Robbins and Morgan Freeman's performances, and Darabont's unhurried pacing, turned a mid-length novella into something that earned seven Oscar nominations.
 
 ## 2. Stand By Me (1986)
 
@@ -38,7 +38,7 @@ Taylor Hackford's adaptation of King's 1992 novel is one of the most underrated 
 
 ## 8. 1922 (2017)
 
-Zak Hilditch's Netflix adaptation of the novella from *[Full Dark, No Stars](https://www.amazon.com/s?k=Full+Dark+No+Stars+Stephen+King&tag=YOURTAG-20)* is a slow, dread-soaked period piece about a Nebraska farmer who murders his wife for her land and spends the rest of the story being consumed by guilt, rats, and the wife's rotting corpse. Thomas Jane's performance holds the film together, and it's proof that King's quieter, more literary horror (closer to a Southern Gothic ghost story than a monster movie) can work just as well on screen as his bigger, splashier horror. See our [full comparison of the film to the novella](/1922-netflix-adaptation-vs-novella/) for what changed.
+Zak Hilditch's Netflix adaptation of the novella from *[Full Dark, No Stars](https://www.amazon.com/s?k=Full+Dark+No+Stars+Stephen+King&tag=constantrea0e-20)* is a slow, dread-soaked period piece about a Nebraska farmer who murders his wife for her land and spends the rest of the story being consumed by guilt, rats, and the wife's rotting corpse. Thomas Jane's performance holds the film together, and it's proof that King's quieter, more literary horror (closer to a Southern Gothic ghost story than a monster movie) can work just as well on screen as his bigger, splashier horror. See our [full comparison of the film to the novella](/1922-netflix-adaptation-vs-novella/) for what changed.
 
 ## 9. Gerald's Game (2017)
 
@@ -50,7 +50,7 @@ Francis Lawrence's adaptation of King's 1979 Bachman Book — a dystopian story 
 
 ## Honorable mentions
 
-*The Life of Chuck* (2025), Mike Flanagan's adaptation of the *[If It Bleeds](https://www.amazon.com/s?k=If+It+Bleeds+Stephen+King&tag=YOURTAG-20)* novella, won the People's Choice Award at the 2024 Toronto International Film Festival and is one of the warmest, least horror-adjacent things ever made from King's work. *The Monkey* (2025), Osgood Perkins's gleefully violent spin on a King short story, is the funniest adaptation on this list, even if it's more interested in splatter-comedy than anything resembling the source story's tone. *Creepshow* (1982), King and George Romero's horror anthology collaboration, and *The Dead Zone* (1983), David Cronenberg's underrated political thriller, both deserve a place close to this list too.
+*The Life of Chuck* (2025), Mike Flanagan's adaptation of the *[If It Bleeds](https://www.amazon.com/s?k=If+It+Bleeds+Stephen+King&tag=constantrea0e-20)* novella, won the People's Choice Award at the 2024 Toronto International Film Festival and is one of the warmest, least horror-adjacent things ever made from King's work. *The Monkey* (2025), Osgood Perkins's gleefully violent spin on a King short story, is the funniest adaptation on this list, even if it's more interested in splatter-comedy than anything resembling the source story's tone. *Creepshow* (1982), King and George Romero's horror anthology collaboration, and *The Dead Zone* (1983), David Cronenberg's underrated political thriller, both deserve a place close to this list too.
 
 ## The ones to skip
 

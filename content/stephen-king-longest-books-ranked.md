@@ -10,7 +10,7 @@ Here's how his longest novels stack up, and — more usefully — which ones act
 
 ## 10. Duma Key (2008) — ~607 pages
 
-A one-armed accident survivor moves to a Florida key to recover and discovers he can paint things into being real, for better and mostly worse. *[Duma Key](https://www.amazon.com/s?k=Duma+Key+Stephen+King&tag=YOURTAG-20)* is one of King's more meditative late-period books — a lot of it is about grief, disability, and the slow process of rebuilding an identity, with the horror creeping in gradually rather than announcing itself. It earns a good chunk of its length through character work, but the back third, once the supernatural plot takes over fully, moves faster than the patient first half promised.
+A one-armed accident survivor moves to a Florida key to recover and discovers he can paint things into being real, for better and mostly worse. *[Duma Key](https://www.amazon.com/s?k=Duma+Key+Stephen+King&tag=constantrea0e-20)* is one of King's more meditative late-period books — a lot of it is about grief, disability, and the slow process of rebuilding an identity, with the horror creeping in gradually rather than announcing itself. It earns a good chunk of its length through character work, but the back third, once the supernatural plot takes over fully, moves faster than the patient first half promised.
 
 ## 9. Fairy Tale (2022) — ~608 pages
 
@@ -22,7 +22,7 @@ A writer in small-town Maine digs up a buried alien spacecraft and the whole tow
 
 ## 7. Bag of Bones (1998) — ~529 pages
 
-A grieving widower retreats to his family's lake house in Maine and gets pulled into both a ghost story and a decades-old town cover-up. *[Bag of Bones](https://www.amazon.com/s?k=Bag+of+Bones+Stephen+King&tag=YOURTAG-20)* is often cited by King himself as one of his personal favorites, and it's a good example of length used well — the slow build is doing real work establishing grief before the haunting kicks in, so the pacing feels earned rather than padded.
+A grieving widower retreats to his family's lake house in Maine and gets pulled into both a ghost story and a decades-old town cover-up. *[Bag of Bones](https://www.amazon.com/s?k=Bag+of+Bones+Stephen+King&tag=constantrea0e-20)* is often cited by King himself as one of his personal favorites, and it's a good example of length used well — the slow build is doing real work establishing grief before the haunting kicks in, so the pacing feels earned rather than padded.
 
 ## 6. Dreamcatcher (2001) — ~620 pages
 
@@ -30,7 +30,7 @@ Four childhood friends on a hunting trip get caught up in an alien invasion and 
 
 ## 5. Needful Things (1991) — ~690 pages
 
-King's own chosen finale for Castle Rock, in which a mysterious new shop owner sells the townspeople exactly what they secretly want — for a price that turns neighbor against neighbor. *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=YOURTAG-20)* earns its length by actually needing room for an ensemble cast — half the book is spent letting you meet enough Castle Rock residents that watching the town tear itself apart later actually lands. For the full rundown of how King used it to close out the town for good, see our [Needful Things guide](/needful-things-guide/).
+King's own chosen finale for Castle Rock, in which a mysterious new shop owner sells the townspeople exactly what they secretly want — for a price that turns neighbor against neighbor. *[Needful Things](https://www.amazon.com/s?k=Needful+Things+Stephen+King&tag=constantrea0e-20)* earns its length by actually needing room for an ensemble cast — half the book is spent letting you meet enough Castle Rock residents that watching the town tear itself apart later actually lands. For the full rundown of how King used it to close out the town for good, see our [Needful Things guide](/needful-things-guide/).
 
 ## 4. Desperation (1996) — ~690 pages
 
@@ -42,11 +42,11 @@ An elderly widower who stops being able to sleep starts seeing things other peop
 
 ## 2. 11/22/63 (2011) — ~849 pages
 
-A high school teacher finds a portal back to 1958 and spends years preparing to stop the Kennedy assassination. *[11/22/63](https://www.amazon.com/s?k=11%2F22%2F63+Stephen+King&tag=YOURTAG-20)* is the best argument on this list for length actually working in a book's favor — the slow, detail-heavy immersion in late-1950s America is the point, not a detour, and the years the protagonist spends living an ordinary life before the climax is what makes the ending hit as hard as it does. It's consistently ranked among King's best work by readers who normally avoid his doorstop novels, which says something.
+A high school teacher finds a portal back to 1958 and spends years preparing to stop the Kennedy assassination. *[11/22/63](https://www.amazon.com/s?k=11%2F22%2F63+Stephen+King&tag=constantrea0e-20)* is the best argument on this list for length actually working in a book's favor — the slow, detail-heavy immersion in late-1950s America is the point, not a detour, and the years the protagonist spends living an ordinary life before the climax is what makes the ending hit as hard as it does. It's consistently ranked among King's best work by readers who normally avoid his doorstop novels, which says something.
 
 ## 1. The Stand (1978 / Complete & Uncut 1990) — ~1,153 pages
 
-A weaponized flu wipes out 99% of the world's population, and the survivors regroup into two camps — one in Boulder, Colorado, one in a fascist Las Vegas run by Randall Flagg — for a final confrontation between good and evil. *[The Stand](https://www.amazon.com/s?k=The+Stand+Stephen+King&tag=YOURTAG-20)* is King's longest solo novel in its Complete and Uncut edition, which restored roughly 400 pages his publisher had originally cut for cost reasons in 1978. Nearly every reader who's tackled it agrees the length is the point — it's a genuine ensemble epic with dozens of fully realized characters, and the uncut material (mostly character backstory) is widely considered an improvement, not padding. If you're deciding which version to read, our guide to [the uncut edition vs. the original](/the-stand-uncut-edition-vs-original/) breaks down exactly what changed.
+A weaponized flu wipes out 99% of the world's population, and the survivors regroup into two camps — one in Boulder, Colorado, one in a fascist Las Vegas run by Randall Flagg — for a final confrontation between good and evil. *[The Stand](https://www.amazon.com/s?k=The+Stand+Stephen+King&tag=constantrea0e-20)* is King's longest solo novel in its Complete and Uncut edition, which restored roughly 400 pages his publisher had originally cut for cost reasons in 1978. Nearly every reader who's tackled it agrees the length is the point — it's a genuine ensemble epic with dozens of fully realized characters, and the uncut material (mostly character backstory) is widely considered an improvement, not padding. If you're deciding which version to read, our guide to [the uncut edition vs. the original](/the-stand-uncut-edition-vs-original/) breaks down exactly what changed.
 
 ## Just missing the top 10
 

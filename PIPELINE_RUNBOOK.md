@@ -41,7 +41,7 @@ Per fire, the routine does exactly one pass:
 1. Picks the topmost unchecked item in the next bucket in rotation.
 2. Researches and writes one ~1200–1500 word Markdown article to `content/<slug>.md`
    (YAML frontmatter: title, slug, description, date; 2–5 Amazon affiliate search
-   links using the fixed pattern `.../s?k=...&tag=YOURTAG-20`, never a fabricated ASIN).
+   links using the fixed pattern `.../s?k=...&tag=constantrea0e-20`, never a fabricated ASIN).
 3. Checks off that topic in `topics_backlog.md`, appending `— published <date>, slug: <slug>`.
 4. **Backlog top-up exception:** if fewer than 5 unchecked topics remain in total, it
    first writes ~10 new topics (same ordering convention) before picking one — and

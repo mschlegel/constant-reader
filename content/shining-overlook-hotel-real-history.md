@@ -4,7 +4,7 @@ slug: shining-overlook-hotel-real-history
 description: "The Overlook Hotel isn't real, but the hotel that inspired it is. Here's the true history of Colorado's Stanley Hotel, Stephen King's 1974 stay in Room 217, and how much of the book actually happened."
 date: 2026-07-16
 ---
-The Overlook Hotel doesn't exist. There's no isolated Colorado resort that goes homicidal every winter, no hedge animals, no Room 237 with a body in the tub. But *[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=YOURTAG-20)* didn't come out of nowhere — Stephen King wrote it after a very real, very unsettling night at a very real hotel, and that hotel has spent the decades since leaning hard into the connection. Here's where the novel comes from, what's true and what King invented, and what you'll actually find if you go looking for the Overlook today.
+The Overlook Hotel doesn't exist. There's no isolated Colorado resort that goes homicidal every winter, no hedge animals, no Room 237 with a body in the tub. But *[The Shining](https://www.amazon.com/s?k=The+Shining+Stephen+King&tag=constantrea0e-20)* didn't come out of nowhere — Stephen King wrote it after a very real, very unsettling night at a very real hotel, and that hotel has spent the decades since leaning hard into the connection. Here's where the novel comes from, what's true and what King invented, and what you'll actually find if you go looking for the Overlook today.
 
 ## The night that started it
 
@@ -40,4 +40,4 @@ Kubrick's 1980 film was shot almost entirely on soundstages in England, using th
 
 Yes — the Stanley Hotel is a fully operating hotel and one of Estes Park's biggest tourist draws specifically because of the King connection, offering ghost tours, a "Shining" film screening playing on a loop in guest rooms, and the Room 217 suite bookable like any other. It's also, worth noting, a genuinely striking piece of early-20th-century architecture regardless of the horror pedigree, with panoramic Rocky Mountain views that don't come through in either adaptation. If you've read the book and want the closest thing to King's actual experience, skip the summer crowds and go in the off-season — which is, appropriately, exactly when he went.
 
-For more on where *The Shining* fits into King's catalog, see our guide to [Stephen King's reading order](/stephen-king-reading-order/), or check out *[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=YOURTAG-20)*, King's own direct sequel following Danny Torrance into adulthood.
+For more on where *The Shining* fits into King's catalog, see our guide to [Stephen King's reading order](/stephen-king-reading-order/), or check out *[Doctor Sleep](https://www.amazon.com/s?k=Doctor+Sleep+Stephen+King&tag=constantrea0e-20)*, King's own direct sequel following Danny Torrance into adulthood.

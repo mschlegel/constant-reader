@@ -6,7 +6,7 @@ date: 2026-07-19
 ---
 *Spoilers for both the novel and both films follow.*
 
-Andy Muschietti's two-part adaptation — *[It](https://www.amazon.com/s?k=It+Chapter+One+Blu-ray&tag=YOURTAG-20)* (2017) and *It: Chapter Two* (2019) — is the most commercially successful Stephen King film ever made, but it takes real liberties with the source novel to get there. Some changes are just practical (a 1,100-page book with a dual timeline doesn't fit two films without cuts); others meaningfully change what the story is about. Here's what's different.
+Andy Muschietti's two-part adaptation — *[It](https://www.amazon.com/s?k=It+Chapter+One+Blu-ray&tag=constantrea0e-20)* (2017) and *It: Chapter Two* (2019) — is the most commercially successful Stephen King film ever made, but it takes real liberties with the source novel to get there. Some changes are just practical (a 1,100-page book with a dual timeline doesn't fit two films without cuts); others meaningfully change what the story is about. Here's what's different.
 
 ## The timeline shift
 
@@ -38,6 +38,6 @@ Tim Curry's 1990 miniseries performance is the version most people over 35 grew 
 
 ## Should you read the book if you've only seen the films?
 
-Yes, if you want the stranger, more ambitious version of this story — the films are a solid, effective adaptation of the surface plot, but the novel's cosmic scope, its interwoven structure, and its more uncomfortable material (some cut for good reason, some just cut for runtime) make it a genuinely different experience, not just a longer version of the same one. Worth having both: *[the novel](https://www.amazon.com/s?k=It+Stephen+King&tag=YOURTAG-20)* for the full story, and *[the two-film set](https://www.amazon.com/s?k=It+Chapter+Two+Blu-ray&tag=YOURTAG-20)* for the version that introduced Pennywise to a new generation.
+Yes, if you want the stranger, more ambitious version of this story — the films are a solid, effective adaptation of the surface plot, but the novel's cosmic scope, its interwoven structure, and its more uncomfortable material (some cut for good reason, some just cut for runtime) make it a genuinely different experience, not just a longer version of the same one. Worth having both: *[the novel](https://www.amazon.com/s?k=It+Stephen+King&tag=constantrea0e-20)* for the full story, and *[the two-film set](https://www.amazon.com/s?k=It+Chapter+Two+Blu-ray&tag=constantrea0e-20)* for the version that introduced Pennywise to a new generation.
 
 For the full breakdown of the novel's plot and what its ending means on the page, see our [complete plot summary](/it-plot-summary-ending-explained/). For where *It* ranks against the rest of King's catalog, check our [ranked list of King's best books](/best-stephen-king-books-ranked/).

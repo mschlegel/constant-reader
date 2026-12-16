@@ -6,7 +6,7 @@ date: 2026-09-14
 ---
 *Spoilers follow for the novel and both TV adaptations, including their endings.*
 
-Stephen King's *[The Stand](https://www.amazon.com/s?k=The+Stand+Stephen+King&tag=YOURTAG-20)* has been adapted for the screen twice, twenty-six years apart, and the two versions barely resemble each other in approach. The 1994 ABC miniseries plays it straight and linear, close to the book. The 2020 CBS All Access series scrambles the timeline, recasts everyone, and — most notably — ends on material Stephen King wrote specifically for the show, not for either version of the novel. Here's how all three tell the same story differently.
+Stephen King's *[The Stand](https://www.amazon.com/s?k=The+Stand+Stephen+King&tag=constantrea0e-20)* has been adapted for the screen twice, twenty-six years apart, and the two versions barely resemble each other in approach. The 1994 ABC miniseries plays it straight and linear, close to the book. The 2020 CBS All Access series scrambles the timeline, recasts everyone, and — most notably — ends on material Stephen King wrote specifically for the show, not for either version of the novel. Here's how all three tell the same story differently.
 
 ## The book, briefly
 
@@ -14,7 +14,7 @@ Published in 1978 and expanded into a [Complete and Uncut Edition](/the-stand-un
 
 ## The 1994 miniseries: faithful, linear, and dated
 
-Written by King himself and directed by Mick Garris, the four-part *[Stephen King's The Stand](https://www.amazon.com/s?k=The+Stand+1994+miniseries&tag=YOURTAG-20)* aired on ABC starting May 8, 1994, running roughly six hours across its four parts. It's the more book-faithful of the two adaptations, telling the story in the same straightforward, chronological order King used: superflu outbreak, dream-driven migration, Boulder Free Zone, and finally Vegas.
+Written by King himself and directed by Mick Garris, the four-part *[Stephen King's The Stand](https://www.amazon.com/s?k=The+Stand+1994+miniseries&tag=constantrea0e-20)* aired on ABC starting May 8, 1994, running roughly six hours across its four parts. It's the more book-faithful of the two adaptations, telling the story in the same straightforward, chronological order King used: superflu outbreak, dream-driven migration, Boulder Free Zone, and finally Vegas.
 
 The cast is a genuine highlight: Gary Sinise as Stu Redman, Molly Ringwald as Frannie Goldsmith, Jamey Sheridan as Randall Flagg, Rob Lowe as the mute Nick Andros, Adam Storke as Larry Underwood, Corin Nemec as Harold Lauder, Laura San Giacomo as Nadine Cross, Miguel Ferrer as Lloyd Henreid, Matt Frewer as Trashcan Man, Bill Fagerbakke as Tom Cullen, and Ruby Dee as Mother Abagail. Several of these performances — Sinise's grounded Stu, Ferrer's genuinely unsettling Lloyd — are still cited as the best screen versions of these characters.
 
