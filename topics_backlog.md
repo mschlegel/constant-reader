@@ -25,7 +25,7 @@ affiliate clicks matter most.
 - [x] Holly Gibney Reading Order: Every Book and Story She Appears In — published 2026-11-05, slug: holly-gibney-reading-order
 - [x] The Outsider Reading Order: How It Connects to the Mr. Mercedes/Holly Universe — published 2026-11-19, slug: the-outsider-reading-order
 - [x] The Talisman and Black House Reading Order (King & Peter Straub Collaborations) — published 2026-12-03, slug: talisman-black-house-reading-order
-- [ ] Stephen King Short Story Collections Reading Order (Night Shift to You Like It Darker)
+- [x] Stephen King Short Story Collections Reading Order (Night Shift to You Like It Darker) — published 2026-12-17, slug: stephen-king-short-story-collections-reading-order
 - [ ] Richard Bachman Books Reading Order (Including The Long Walk, Thinner, and Running Man)
 - [ ] Gwendy's Button Box Trilogy Reading Order (Castle Rock Tie-In With Richard Chizmar)
 - [ ] The Dark Tower Tie-In Novels: Where Insomnia, Black House, and Hearts in Atlantis Fit In
