@@ -44,7 +44,7 @@ affiliate clicks matter most.
 - [x] The Best Stephen King Movie Adaptations, Ranked — published 2026-11-12, slug: best-stephen-king-movie-adaptations-ranked
 - [x] Stephen King's Best Books From the 1990s — published 2026-11-26, slug: stephen-king-best-books-1990s
 - [x] The Best Stephen King Short Stories, Ranked — published 2026-12-10, slug: best-stephen-king-short-stories-ranked
-- [ ] The Best Stephen King TV Series Adaptations, Ranked
+- [x] The Best Stephen King TV Series Adaptations, Ranked — published 2026-12-21, slug: best-stephen-king-tv-series-adaptations-ranked
 - [ ] Stephen King's Best Books From the 2000s
 - [ ] The Best Stephen King Opening Lines, Ranked
 
